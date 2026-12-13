@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Classroom",
+  "description": "Explore the Universe. Visualize the Impossible. Understand the Cosmos. An immersive astronomy learning platform with 12 interactive simulations and a 3D Universe Explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
